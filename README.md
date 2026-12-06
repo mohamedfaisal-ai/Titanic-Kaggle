@@ -1,6 +1,6 @@
 # 🚢 Titanic - Kaggle Machine Learning Competition
 
-This project is my solution to the **Kaggle Titanic competition**, where I achieved **Top 9%** on the public leaderboard.
+This project is my solution to the **Kaggle Titanic competition**.
 
 The notebook focuses on **clean feature engineering**, **proper preprocessing**, and **model tuning** using classical machine learning models.
 
@@ -45,13 +45,6 @@ Hyperparameters were optimized using **GridSearchCV** with stratified folds.
 
 ---
 
-## 🏆 Result
-- **Top 9%** on Kaggle Titanic competition leaderboard
-
-This result was achieved by focusing on **feature engineering and proper model validation**, not deep learning.
-
----
-
 ## ▶️ How to Run Locally
 
 1. Download the dataset from Kaggle:
@@ -62,5 +55,4 @@ This result was achieved by focusing on **feature engineering and proper model v
    - `test.csv`
 
 3. Run the notebook:
-```bash
-jupyter notebook titanic-top9%.ipynb
+
